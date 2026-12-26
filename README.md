@@ -50,6 +50,16 @@ npm run build
 
 The production build creates `main.js` in the repository root. Attach it to the GitHub release together with the root `manifest.json` and `styles.css`. The release tag must equal the version in the manifest.
 
+## Support Development
+
+LaTeX Bridge is free and open-source software.
+
+If this plugin improves your mathematical writing workflow, you can voluntarily support its continued maintenance and development through Ko-fi. Your support helps cover development tools, software maintenance and independent research.
+
+All existing features remain free.
+
+[Support LaTeX Bridge on Ko-fi](https://ko-fi.com/nikitatokariev)
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
